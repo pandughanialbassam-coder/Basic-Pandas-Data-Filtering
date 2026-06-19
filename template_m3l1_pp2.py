@@ -55,7 +55,6 @@ for fn in uploaded.keys():
 
 # Berapa mean aritmatika dan median ukuran aplikasi (Size)?
 ('Mean Size :', df['Size'].mean())
-
 ('Median Size:', df['Size'].median())
 
 # Berapa harga aplikasi yang paling mahal?
